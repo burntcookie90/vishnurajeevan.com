@@ -63,6 +63,7 @@ plugins:
 include:
   - '_redirects'
   - '_img'
+  - '_headers'
 
 defaults:
   # _posts
